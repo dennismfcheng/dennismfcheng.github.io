@@ -74,3 +74,25 @@
 @media(max-width:820px){.nav{height:64px;flex-wrap:wrap}.nav-toggle{display:block}.nav-links{display:none;position:absolute;top:64px;left:0;right:0;background:#0e1c52;padding:20px;flex-direction:column;align-items:stretch;gap:14px;border-bottom:1px solid var(--line);font-size:1rem}.nav-links.open{display:flex}.nav-contact{text-align:center}}
 .crypto-controls button{min-height:44px}
 .crypto-video{max-width:800px;width:100%;margin-inline:auto}
+
+/* Brighter blue/violet theme — Dennis live review 2026-12-24 */
+:root{--bg:#162a6b;--panel:#1e3680;--panel2:#27418f;--line:#4a63b8;--ink:#ffffff;--muted:#d3ddff;--accent:#8fc7ff;--violet:#a58cff}
+.header{background:rgba(22,42,107,.96)}
+.strip,.projects-section{background:#1a3175}
+.skills-panel{background:linear-gradient(145deg,#2b3f8f,#1d3580 70%);border-color:#556fc0}
+.skills-panel a{border-top-color:#4a63b8}
+.skills-panel small{color:#dbe4ff}
+.crypto-section{background:radial-gradient(900px 500px at 90% 0%,rgba(165,140,255,.45),transparent 55%),linear-gradient(135deg,#24409a,#162a6b)}
+.crypto-steps div{background:rgba(39,65,143,.8)}
+.crypto-video video{background:#1a2f73}
+.focus-card{background:linear-gradient(145deg,#2a3d8c,#1e3680);border-color:#556fc0}
+.insight-card{background:linear-gradient(140deg,#2a3d8c,#1e3680)}
+.contact{background:linear-gradient(125deg,#2b3f8f,#1d3580)}
+.project-visual{background:#243a85}
+.proof:target,.experience-card:target{background:#2b3f8f}
+.pillar:hover{background:#27418f}
+.repo-panel{background:#1a3175}
+.case-architecture{background:#1e3680}
+.case-architecture div{background:#2b3f8f}
+.article-cta{background:#27418f}
+@media(max-width:820px){.nav-links{background:#1e3680}}
