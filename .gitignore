@@ -1,0 +1,14 @@
+# Keep local secret material and sample private keys out of the public repo.
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.log
+secrets/
+private/
+__pycache__/
+.DS_Store
